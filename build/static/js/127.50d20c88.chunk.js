@@ -1,0 +1,2 @@
+"use strict";(self.webpackChunk=self.webpackChunk||[]).push([[127],{127:(e,a,r)=>{r.r(a),r.d(a,{default:()=>n});const n=[{id:1,email:"admin@rentacar.com",password:"admin123",name:"Administrador",role:"admin"},{id:2,email:"gerente@rentacar.com",password:"gerente123",name:"Gerente General",role:"manager"}]}}]);
+//# sourceMappingURL=127.50d20c88.chunk.js.map

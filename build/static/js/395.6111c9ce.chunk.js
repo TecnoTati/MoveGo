@@ -1,0 +1,2 @@
+"use strict";(self.webpackChunk=self.webpackChunk||[]).push([[395],{395:(e,a,n)=>{n.r(a),n.d(a,{default:()=>l});const l=[{id:1,name:"Juan P\xe9rez",email:"juan@example.com",phone:"5551234567",licenseNumber:"MX12345678",rentals:[1,3]},{id:2,name:"Mar\xeda Garc\xeda",email:"maria@example.com",phone:"5557654321",licenseNumber:"MX87654321",rentals:[2]}]}}]);
+//# sourceMappingURL=395.6111c9ce.chunk.js.map
